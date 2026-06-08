@@ -680,6 +680,49 @@
     color: #e5e7eb;
     margin-bottom: 30px;
   }
+  .supply-hero {
+    background:
+      linear-gradient(
+        rgba(15, 25, 40, 0.75),
+        rgba(15, 25, 40, 0.75)
+      ),
+      url("images/supply-hero.jpg") center center/cover no-repeat;
+  }
+  .supply-hero h1 {
+    color: white;
+    font-weight: 800;
+  }
+  .supply-hero h1,
+.supply-hero p,
+.supply-hero .eyebrow {
+  text-shadow: 0 3px 10px rgba(0,0,0,0.6);
+}
+.supply-hero h1 {
+  color: white;
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.supply-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 16px 36px;
+  background: #b08a5b;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.supply-btn:hover {
+  background: #c79b64;
+  transform: translateY(-2px);
+}
+
+
   
   @media (max-width: 900px) {
 
