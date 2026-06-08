@@ -390,10 +390,122 @@
     margin-bottom: 20px;
   }
   
+  /* FULL SERVICES SECTION WITH IMAGES */
+
+.services {
+  padding: 110px 8%;
+  background: #f5f7fa;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #b08a5b;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.services h2 {
+  font-size: 44px;
+  max-width: 850px;
+  margin: 0 auto 20px;
+  color: #1f2f46;
+}
+
+.services-intro {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.service-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+
+.service-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.service-content {
+  padding: 30px;
+  border-top: 5px solid #1f2f46;
+}
+
+.service-card h3 {
+  font-size: 24px;
+  margin-bottom: 14px;
+  color: #1f2f46;
+}
+
+.service-card p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.service-card ul {
+  padding-left: 20px;
+  color: #1f2f46;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+/* STATS SECTION */
+
+.stats-section {
+  background: linear-gradient(to right, #1f2f46, #2f4668);
+  padding: 90px 8%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.stat-box {
+  color: white;
+}
+
+.stat-box h2 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.stat-box p {
+  font-size: 18px;
+  color: #dbe4ee;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
   /* MOBILE */
   
   @media (max-width: 900px) {
-  
     .navbar {
       flex-direction: column;
   
@@ -577,6 +689,18 @@
     .quality-grid,
     .process-grid {
         grid-template-columns: 1fr;
+    }
+
+    .service-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .stats-section {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services h2 {
+      font-size: 34px;
     }
 
 }
