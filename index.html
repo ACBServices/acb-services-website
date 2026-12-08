@@ -199,7 +199,7 @@
         <div class="experience-grid">
   
           <div class="experience-card">
-            <h3>20+ Years</h3>
+            <h3>30+ Years</h3>
             <p>Industry experience in facility operations and service management.</p>
           </div>
   
@@ -368,84 +368,141 @@
     <a href="#contact" class="btn">Request a Quote</a>
   </section>
   
-  <!-- CONTACT -->
+  <!-- CONTACT + QUOTE FORM -->
   <section class="contact" id="contact">
 
-    <h2>Contact Us</h2>
+    <p class="eyebrow">Get In Touch</p>
 
-    <div class="contact-box">
+    <h2>Request a Quote</h2>
 
-      <div class="contact-item">
+    <p class="contact-intro">
+      Tell us about your facility and we'll get back to you to discuss your cleaning needs.
+    </p>
 
-        <img src="images/phonelogo.png" alt="Phone">
+    <div class="contact-layout">
 
-        <a href="tel:6096951010">
-          609-695-1010
-        </a>
+      <!-- LEFT: CONTACT DETAILS -->
+      <div class="contact-box">
 
-      </div>
+        <h3>Contact Information</h3>
 
+        <div class="contact-item">
+          <img src="images/phonelogo.png" alt="Phone">
+          <a href="tel:6096951010">609-695-1010</a>
+        </div>
 
+        <div class="contact-item">
+          <img src="images/email.png" alt="Email">
+          <a href="mailto:info@allcleaninc.com">info@allcleaninc.com</a>
+        </div>
 
-      <div class="contact-item">
+        <div class="contact-item">
+          <img src="images/linkedinlogo.png" alt="LinkedIn">
+          <a href="https://www.linkedin.com/company/allcleaninc/" target="_blank">LinkedIn Page</a>
+        </div>
 
-        <img src="images/email.png" alt="Email">
-
-        <a href="mailto:info@allcleaninc.com">
-
-          info@allcleaninc.com
-
-        </a>
-
-      </div>
-
-
-
-      <div class="contact-item">
-
-        <img src="images/website.png" alt="Website">
-
-        <a href="https://acbservicesinc.com" target="_blank">
-          acbservicesinc.com
-        </a>
+        <div class="contact-address">
+          <strong>Office</strong>
+          <p>550 West Ingham Ave<br>Ewing, NJ 08638</p>
+        </div>
 
       </div>
 
+      <!-- RIGHT: QUOTE FORM (sends to info@allcleaninc.com through FormSubmit) -->
+      <form class="quote-form" action="https://formsubmit.co/info@allcleaninc.com" method="POST">
 
+        <input type="hidden" name="_subject" value="New Quote Request - acbservicesinc.com">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off">
 
-      <div class="contact-item">
+        <div class="form-row">
+          <label>
+            Full Name *
+            <input type="text" name="Name" required>
+          </label>
+          <label>
+            Company / Organization
+            <input type="text" name="Company">
+          </label>
+        </div>
 
-        <img src="images/linkedinlogo.png" alt="LinkedIn">
+        <div class="form-row">
+          <label>
+            Email *
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="Phone">
+          </label>
+        </div>
 
-        <a
-          href="https://www.linkedin.com/company/allcleaninc/"
-          target="_blank"
-        >
+        <label>
+          Facility Type
+          <select name="Facility Type">
+            <option value="">Select one</option>
+            <option>Commercial Office</option>
+            <option>School / Educational Facility</option>
+            <option>Government / Municipal Building</option>
+            <option>Commercial Property</option>
+            <option>Retail Space</option>
+            <option>Multi-Site Facility</option>
+            <option>ACJ&amp;R Supply Products</option>
+            <option>Other</option>
+          </select>
+        </label>
 
-          LinkedIn Page
+        <label>
+          How Can We Help? *
+          <textarea name="Message" rows="5" required></textarea>
+        </label>
 
-        </a>
+        <button type="submit" class="btn form-btn">Send Request</button>
 
-      </div>
+      </form>
 
     </div>
 
   </section>
 
- 
-
-
-
 
   <!-- FOOTER -->
-  <footer>
+  <footer class="site-footer">
 
-    <p>
-      © 2026 ACB Services Inc.
-      All Rights Reserved.
-    </p>
+    <div class="footer-grid">
+
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">
+          <img src="images/logo.png" alt="ACB Logo">
+          <span>ACB Services, Inc.</span>
+        </div>
+        <p>Commercial cleaning, facility services, and janitorial supplies for offices, schools, and government buildings.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="supply.html">ACJ&amp;R Supply</a>
+        <a href="index.html#contact">Request a Quote</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>550 West Ingham Ave<br>Ewing, NJ 08638</p>
+        <a href="tel:6096951010">609-695-1010</a>
+        <a href="mailto:info@allcleaninc.com">info@allcleaninc.com</a>
+        <a href="https://www.linkedin.com/company/allcleaninc/" target="_blank">LinkedIn</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 ACB Services Inc. All Rights Reserved.</p>
+    </div>
 
   </footer>
+
 
 </body>
 </html>
