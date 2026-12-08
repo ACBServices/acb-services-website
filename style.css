@@ -1280,3 +1280,110 @@ a.logo {
   }
 
 }
+
+
+
+/* =========================================
+   PHONE MENU (added Dec 2026)
+   ========================================= */
+
+/* hidden on computers */
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 900px) {
+
+  /* compact header: logo left, menu button right */
+  .navbar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    height: auto;
+    padding: 12px 20px;
+  }
+
+  .logo img {
+    height: 42px;
+  }
+
+  .logo span {
+    font-size: 18px;
+  }
+
+  nav {
+    margin-top: 0;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 46px;
+    height: 46px;
+    padding: 11px;
+    background: #1f2f46;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: white;
+    border-radius: 2px;
+    transition: 0.3s ease;
+  }
+
+  /* turns the three lines into an X when open */
+  .menu-open .menu-toggle span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .menu-open .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-open .menu-toggle span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  /* menu links hidden until the button is tapped */
+  .main-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 12px;
+    border-top: 1px solid #e3e8ef;
+  }
+
+  .menu-open .main-nav {
+    display: flex;
+  }
+
+  .main-nav > a,
+  .nav-dropdown > a {
+    display: block;
+    margin: 0;
+    padding: 15px 4px;
+    font-size: 18px;
+    border-bottom: 1px solid #e3e8ef;
+  }
+
+  .nav-dropdown {
+    display: block;
+  }
+
+  .main-nav .nav-cta {
+    margin-top: 16px;
+    text-align: center;
+    border-bottom: none;
+    padding: 15px;
+  }
+
+}
